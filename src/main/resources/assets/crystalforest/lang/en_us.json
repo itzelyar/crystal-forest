@@ -4,5 +4,8 @@
   "block.crystalforest.shimmer_sprout": "Shimmer Sprout",
   "item.crystalforest.shimmer_sprout": "Shimmer Sprout",
   "entity.crystalforest.crystal_wisp": "Crystal Wisp",
-  "biome.crystalforest.crystal_forest": "Crystal Forest"
+  "biome.crystalforest.crystal_forest": "Crystal Forest",
+  "enchantment.crystalforest.crystal_sight": "Crystal Sight",
+  "enchantment.crystalforest.wisp_step": "Wisp Step",
+  "enchantment.crystalforest.lifebloom": "Lifebloom"
 }

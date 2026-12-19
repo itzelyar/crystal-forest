@@ -9,7 +9,8 @@ displayName="Crystal Forest"
 authors="itzelyar"
 description='''Adds the Crystal Forest biome: purple trees, glowing Crystal Blooms and Shimmer Sprouts,
 amethyst clusters, sparkles in the air, Crystal Wisps that trade gifts for amethyst shards,
-and Crystal Shrines with loot chests. Needs TerraBlender.'''
+and Crystal Shrines whose chests hold exclusive enchantments:
+Crystal Sight, Wisp Step and Lifebloom. Needs TerraBlender.'''
 
 [[dependencies.crystalforest]]
     modId="forge"

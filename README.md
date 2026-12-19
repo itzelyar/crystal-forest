@@ -15,6 +15,16 @@ A Forge mod for **Minecraft 26.2** (Forge 65.1.10) that adds a new biome: the **
   - Drops amethyst shards and glowstone dust.
 - **Crystal Shrine:** small amethyst-and-calcite ruins in the Crystal Forest with a loot chest: amethyst, Crystal Blooms, emeralds, diamonds, enchanted books, golden apples and a rare music disc.
 
+## Exclusive enchantments (the reason to go there!)
+
+These **can't** be found at the enchanting table, from villagers or in any other loot. The only way to get them is a book from a **Crystal Shrine** chest, and every shrine chest has one.
+
+- **Crystal Sight** (helmet): permanent Night Vision while you wear it.
+- **Wisp Step I–III** (boots): walk 10/20/30% faster, take less fall damage, and leave a trail of sparkles.
+- **Lifebloom I–III** (swords, axes and other melee weapons): each hit has a 25% chance to give you Regeneration II for 2/3/4 seconds.
+
+Put the book on your gear with an anvil.
+
 ## Tips
 
 - The biome only appears in **new chunks**, so make a new world or travel to unexplored land.
