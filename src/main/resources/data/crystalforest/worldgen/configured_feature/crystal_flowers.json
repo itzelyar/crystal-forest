@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "crystalforest:crystal_bloom"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "crystalforest:shimmer_sprout"
+          },
+          "weight": 2
+        }
+      ]
+    }
+  }
+}

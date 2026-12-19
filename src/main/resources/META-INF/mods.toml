@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[65,)"
+license="MIT"
+
+[[mods]]
+modId="crystalforest"
+version="1.0.0"
+displayName="Crystal Forest"
+authors="itzelyar"
+description='''Adds the Crystal Forest biome: purple trees, glowing Crystal Blooms and Shimmer Sprouts,
+amethyst clusters, sparkles in the air, Crystal Wisps that trade gifts for amethyst shards,
+and Crystal Shrines with loot chests. Needs TerraBlender.'''
+
+[[dependencies.crystalforest]]
+    modId="forge"
+    mandatory=true
+    versionRange="[65,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.crystalforest]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.2,26.3)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.crystalforest]]
+    modId="terrablender"
+    mandatory=true
+    versionRange="[26.2.0.0.0,)"
+    ordering="AFTER"
+    side="BOTH"

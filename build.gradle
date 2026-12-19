@@ -1,0 +1,51 @@
+// Crystal Forest - Forge mod for Minecraft 26.2 (needs TerraBlender)
+// Based on the official Forge 26.2 MDK (Forge 65.1.10).
+
+plugins {
+    id 'java'
+    id 'idea'
+    id 'eclipse'
+    id 'net.minecraftforge.gradle' version '[7.0.17,8)'
+}
+
+version = '1.0.0'
+group = 'com.crystalforest'
+base.archivesName = 'crystalforest-26.2'
+
+// Minecraft 26.1+ runs on Java 25, so the mod targets Java 25.
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+minecraft {
+    runs {
+        configureEach {
+            workingDir = layout.projectDirectory.dir('run')
+            systemProperty 'eventbus.api.strictRuntimeChecks', 'true'
+        }
+
+        register('client')
+
+        register('server') {
+            args '--nogui'
+        }
+    }
+}
+
+repositories {
+    minecraft.mavenizer(it)
+    maven fg.forgeMaven
+    maven fg.minecraftLibsMaven
+    mavenCentral()
+}
+
+dependencies {
+    implementation minecraft.dependency('net.minecraftforge:forge:26.2-65.1.10')
+    annotationProcessor 'net.minecraftforge:eventbus-validator:7.0.5'
+    // TerraBlender adds our biome to normal worlds (same version Biomes O' Plenty uses for 26.2)
+    implementation 'com.github.glitchfiend:TerraBlender-forge:26.2-26.2.0.0.1'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
